@@ -19,7 +19,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 11,12|香港|@ripaojiedian
+  name: 11|🇭🇰 香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -29,13 +29,12 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
 - client-fingerprint: chrome
-  flow: ''
-  name: 11,12|香港1|@ripaojiedian
+  name: 11|🇭🇰 香港1|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -45,7 +44,20 @@ proxies:
   servername: hk01.nube.mirrorspeed.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 12|香港|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.246
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
